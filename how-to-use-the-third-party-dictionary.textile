@@ -1,0 +1,30 @@
+AlphaDict don't support some dict formats directly but provides some tools to convert 
+these third-party dictionary to AlphaDict's front-end xml. 
+
+It's a little annoy,does it? Anyway,These tools are all python scripts, pretty simple.
+They are easy to use and at 
+    /usr/local/share/alphadict/tools  -- linux, unix
+    'installing direcotry'/tools -- win32.
+
+stardict
+------------------------------
+1) put all the files of startdict's dictionary to a directory like foo.
+   foo/ [foo_xx.idx, foo_xx.ifo, foo_xx.dict]
+2) # python stardict_to_aldictxml.py  foo/foo_xx   foo_xx.xml
+3) # AlConvert foo_xx.xml  foo_xx
+     you will get foo_xx.aldict
+
+You can downlaod the dictionaries of stardict from here:
+    "http://abloz.com/huzheng/stardict-dic"
+
+
+cedict
+------------------------------
+Currently, only support 'text' format, please download 'text' insteadof 'xml' format.
+
+# python cedict_to_aldictxml.py  foo.txt
+# AlConvert foo.xml foo
+    you will get foo.aldict
+
+You can download the cedict dicionary form here:
+    "http://www.mdbg.net/chindict/chindict.php?page=cedict"
