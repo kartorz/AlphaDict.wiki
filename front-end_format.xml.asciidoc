@@ -1,4 +1,3 @@
-<textarea>
 <?xml version="1.0"  encoding="UTF-8" ?>
 
 <!--   Front-end format of alphadict v1
@@ -11,7 +10,7 @@ More detail about Dictionary's internal format see "dictionary_inner.pdf"
 -->
 
 <alphadict>
-  <header><pre><code></code></pre>
+  <header>
     <!-- If you don't want to sepcify any tag, just leave a null value. 
          for example: <version\> or <version><version>
     -->
@@ -91,4 +90,3 @@ Sample Sentence:
 	</explanation>
 </boy>
 -->
-</textarea>
