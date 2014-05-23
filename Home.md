@@ -1,14 +1,16 @@
-Roadmap
+AlphaDict 1.2
+	(Todo):
+	-- Release windows version.
+	-- Added words book.
+        -- Support other GPL dicts.
 
-    V1.0 
+AlphaDict 1.0
+	The first version: basically lookup, support cedict and stardict dictionaries
+	by using tools to convert.
 
-
-
-
-Dictionary
-
-[How to make dictionary](https://github.com/kartorz/AlphaDict/wiki/How-to-make-dictionary)
-
-[Where to put my dictionaries](https://github.com/kartorz/AlphaDict/wiki/where-to-put-my-dictionaries)
-
-[How to use the third-party dictionary](https://github.com/kartorz/AlphaDict/wiki/how-to-use-the-third-party-dictionary)
+AlConvert 1.0
+	The first version: support "Front-end format of alphadict v1" and
+        "File Structure of Alphadict Dictionary Version 1".
+	
+	Support duplicate index, eg: the same index string within in the tree,
+	with different explantion. This is a unpleasant feature, for supporting cedict.
