@@ -10,7 +10,7 @@ More detail about Dictionary's internal format see "dictionary_inner.pdf"
 -->
 
 <alphadict>
-  <header>
+  <header><pre><code></code></pre>
     <!-- If you don't want to sepcify any tag, just leave a null value. 
          for example: <version\> or <version><version>
     -->
