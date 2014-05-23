@@ -17,13 +17,15 @@ More detail about Dictionary's internal format see "dictionary_inner.pdf"
     <version>[ver]</version>
 
     <srclan>[language]</srclan>
+
     <detlan>[language]</detlan>
+
     <!-- Translate 'srclan' language to 'detlan' language. 
-      value of 'language' defines in "../src/system/language.txt.in"
-      if user want to add new language, must add to language.txt.in too.
+      value of 'language' defines in "../src/system/language.txt" and installing directory.
+      if user want to add new language, must add to language.txt of installing directory too.
       
       if you don't want to specify, specify it to 'any', or just leave it.
-        <srclan>any</srclan>  || <srclan\>      
+        <srclan>any</srclan>  || <srclan\> 
     -->
 
     <charset>utf-8</charset>  <!-- Only support uft-8  -->
@@ -32,11 +34,13 @@ More detail about Dictionary's internal format see "dictionary_inner.pdf"
     <!-- the number of words in dictionary. -->
 
     <publisher>[name]</publisher>
+
     <publishdate>[date]</publishdate> 
     <!-- Data Format:
 	 Year-month-day. for exmple: 2014-05-14
     -->
     <dictversion>x.x</dictversion> <!-- x's rang is [0..255] -->
+
     <dictname>[name]</dictname>
   </header>
 
