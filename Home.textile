@@ -1,3 +1,11 @@
+AlphaDict is a lightweight, less dependence, cross platform open source 
+dictionary software,supproting linux,unix and windows. 
+
+AlphaDict has opened its dictionary format that you can make your own dictionary, 
+also supports many third-party dictionary formats: cedict, startdict. 
+AlphaDict has made some open source dictionaries, you can download from
+    "http://pan.baidu.com/s/1o6uhAyQ"
+
 AlphaDict 1.2
 	(Todo):
 	-- Release windows version.
