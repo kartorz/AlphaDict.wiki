@@ -1,3 +1,4 @@
+<textarea>
 <?xml version="1.0"  encoding="UTF-8" ?>
 
 <!--   Front-end format of alphadict v1
@@ -90,3 +91,4 @@ Sample Sentence:
 	</explanation>
 </boy>
 -->
+</textarea>
