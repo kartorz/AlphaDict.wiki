@@ -1,5 +1,9 @@
-Documentation
-   
-Dictionary
+Roadmap
+    V1.0 
 
-Project Information
+Dictionary
+    How to make dictionary
+
+    Where to put my dictionaries
+
+    How to use the third-party dictionary
