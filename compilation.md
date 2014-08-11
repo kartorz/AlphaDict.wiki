@@ -20,7 +20,7 @@ Compile
   Now, You can enjoy 'AlphaDict'. 
 * $ make uninstall
 
-### win32
+### windows
 ####  VS2010
 * Install qt-opensource-windows-x86-msvc2010_opengl-5.3.0.exe
 * Install boost_1_55, compile it follow the instructions.
