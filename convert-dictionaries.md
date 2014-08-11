@@ -12,7 +12,7 @@ $ python xx_toaldictxml.py
 
 stardict
 --------
-* put all the dictionary files to a directory, like foo.    
+* Put all the dictionary files to a directory, like foo.    
    foo/ [foo_xx.idx, foo_xx.ifo, foo_xx.dict]
 * $ python stardict_to_aldictxml.py -i foo/foo_xx  -o  foo_xx.xml
 * $ AlConvert -o foo_xx   foo_xx.xml      
@@ -22,7 +22,7 @@ Dictionaries of stardict [*download*](http://abloz.com/huzheng/stardict-dic)
 
 cedict
 ------
-cedict dictionaries [*download*](http://www.mdbg.net/chindict/chindict.php?page=cedict)       
+Cedict dictionaries [*download*](http://www.mdbg.net/chindict/chindict.php?page=cedict)       
 Currently, only support 'text' format, please download 'text' insteadof 'xml' format.
 
 * $ python cedict_to_aldictxml.py -i foo.txt
@@ -31,7 +31,7 @@ Currently, only support 'text' format, please download 'text' insteadof 'xml' fo
 
 dicts.info
 ----------    
-bilingual dictionaries [download](http://www.dicts.info/uddl.php)    
+Bilingual dictionaries [download](http://www.dicts.info/uddl.php)    
 Select "File format: UTF-8 plain text", then "Download dictionary".
 
 Here is a example for coverting.
