@@ -22,17 +22,16 @@ Dictionaries of stardict [*download*](http://abloz.com/huzheng/stardict-dic)
 
 cedict
 ------
+cedict dictionaries [*download*](http://www.mdbg.net/chindict/chindict.php?page=cedict)
 Currently, only support 'text' format, please download 'text' insteadof 'xml' format.
 
 * $ python cedict_to_aldictxml.py -i foo.txt
 * $ AlConvert -o foo  foo.xml    
     you will get foo.aldict
 
-cedict dictionaries [*download*](http://www.mdbg.net/chindict/chindict.php?page=cedict)
-
 dicts.info
 ----------    
-bilingual [dictionaries](http://www.dicts.info/uddl.php)
+bilingual dictionaries [download](http://www.dicts.info/uddl.php)    
 Select "File format: UTF-8 plain text", then "Download dictionary".
 
 Here is a example for coverting.
