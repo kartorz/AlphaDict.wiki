@@ -5,7 +5,8 @@ Usually, you only need to know the 'front-end_format.xml',There are two steps to
 * Create a xx.xml accoring to front-end_format.xml format.
 * Use AlConvert(.exe) to convert xx.xml to xx.aldict.    
     * $ AlConvert -o xx xx.xml    
-    * AlConvert shall create a dictionary: xx.aldict.    
+    * AlConvert shall create a dictionary: xx.aldict.        
+    
 AlConvert supports multi-xml files. You can split a large xml into a few files, or merge a few xml files into a dict.    
 $ AlConvert -o xx xx.xml  xx_2.xml  xx_3.xml 
 
