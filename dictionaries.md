@@ -7,7 +7,7 @@ Usually, you only need to know the 'front-end_format.xml',There are two steps to
     * $ AlConvert -o xx xx.xml    
     * AlConvert shall create a dictionary: xx.aldict.    
 AlConvert supports multi-xml files. You can split a large xml into a few files, or merge a few xml files into a dict.    
-* $ AlConvert -o xx xx.xml  xx_2.xml  xx_3.xml 
+$ AlConvert -o xx xx.xml  xx_2.xml  xx_3.xml 
 
 doc/alphadict_en-ch.xml is a example, You can refrence them to build your dictionary.
 
