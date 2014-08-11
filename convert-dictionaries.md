@@ -7,7 +7,7 @@ It's a little annoy, does it? Anyway,These tools are all python scripts, pretty 
 I will make some dictionaries previously, but the best way is to convert by yourself, 
 because these dictionaries will update from time to time.
 
-* $ python xx_toaldictxml.py     
+$ python xx_toaldictxml.py     
   will show usage.
 
 stardict
