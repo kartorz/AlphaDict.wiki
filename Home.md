@@ -9,10 +9,10 @@ Features:
   * Be easy to make your own dictionary.
 
 You can download software, code, dicts and get information from the below URLs.
-  sourceforge: "http://sourceforge.net/projects/alphadict"
-  github     : "https://github.com/kartorz/AlphaDict"
-  netdisk    : "http://pan.baidu.com/s/1dD9v12D"
-  wiki       : "https://github.com/kartorz/AlphaDict/wiki"
+  * sourceforge: "http://sourceforge.net/projects/alphadict"
+  * github     : "https://github.com/kartorz/AlphaDict"
+  * netdisk    : "http://pan.baidu.com/s/1dD9v12D"
+  * wiki       : "https://github.com/kartorz/AlphaDict/wiki"
 
 HOWTOs
 ------
