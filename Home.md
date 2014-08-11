@@ -18,7 +18,7 @@ HOWTOs
 ------
 * How to Compile :  [[compilation]]
 * How to Make Dictionaries : [[dictionaries]]
-* How to Append Dictionaries  : [[dictionaries]]
+* How to Append Dictionaries to AlphaDict : [[dictionaries]]
 * How to Use the Third-Party Dictionaries
 * How to Report Bugs, Contribute or Contact
 
