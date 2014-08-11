@@ -21,7 +21,7 @@ Compile
 * $ make uninstall
 
 ### windows
-####      VS2010
+####VS2010
 * Install qt-opensource-windows-x86-msvc2010_opengl-5.3.0.exe
 * Install boost_1_55, compile it follow the instructions.
 * Open the solution file: VS2010/AlphaDict/AlphaDict.sln.
