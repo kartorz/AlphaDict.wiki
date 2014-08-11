@@ -2,8 +2,8 @@ AlphaDict by joni (li liqiong), is a lightweight, cross platform open source dic
 
 HOWTOs
 ------
-* To compile code see [[compilation]]
-
+* To compile code see:  [[compilation]]
+* 
 AlphaDict has made some open source dictionaries, you can download from
     "http://pan.baidu.com/s/1o6uhAyQ"
 
