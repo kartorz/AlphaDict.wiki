@@ -10,19 +10,18 @@ ubuntu14.04:
 
 Compile
 -------
-### linux,unix    
+### linux,unix ###   
 * $ ./configure  
 * $ ./configure --help
-  can give you some useful information, if you get trouble and want to
-  set some custom configurations to fix it.
+  can give you some useful information, if you get trouble and want to set some custom configurations to fix it.
 * $ make 
 * $ make install
-* $ AlphaDict
+* $ AlphaDict    
   Now, You can enjoy 'AlphaDict'. 
 * $ make uninstall
 
-### win32    
-  VS2010    
+### win32 ###   
+####  VS2010 ####   
 * Install qt-opensource-windows-x86-msvc2010_opengl-5.3.0.exe
 * Install boost_1_55, compile it follow the instructions.
 * Open the solution file: VS2010/AlphaDict/AlphaDict.sln.
