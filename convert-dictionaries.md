@@ -22,7 +22,7 @@ Dictionaries of stardict [*download*](http://abloz.com/huzheng/stardict-dic)
 
 cedict
 ------
-cedict dictionaries [*download*](http://www.mdbg.net/chindict/chindict.php?page=cedict)
+cedict dictionaries [*download*](http://www.mdbg.net/chindict/chindict.php?page=cedict)       
 Currently, only support 'text' format, please download 'text' insteadof 'xml' format.
 
 * $ python cedict_to_aldictxml.py -i foo.txt
