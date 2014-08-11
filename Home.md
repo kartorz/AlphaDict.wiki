@@ -1,5 +1,7 @@
 AlphaDict by joni (li liqiong), is a lightweight, cross platform open source dictionary software,supproting linux,unix and windows. It has a open dictionary format that you can make your own dictionary,  also supports many third-party dictionary formats: cedict, startdict. 
 
+HOWTOs
+======
 
 AlphaDict has made some open source dictionaries, you can download from
     "http://pan.baidu.com/s/1o6uhAyQ"
