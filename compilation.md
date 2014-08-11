@@ -1,12 +1,11 @@
 Installing the required packages
 --------------------------------
-### AlphaDict depends:
+AlphaDict depends:
   * QT5(gui): "http://qt-project.org/downloads" 
   * boost: "http://www.boost.org/"
 
-### ubuntu14.04:
-    sudo apt-get install libboost1.55-dev libboost-filesystem1.55-dev
-         qtbase5-dev libqt5x11extras5-dev
+ubuntu14.04:
+    sudo apt-get install libboost1.55-dev libboost-filesystem1.55-dev qtbase5-dev libqt5x11extras5-dev
 
 
 Compile
