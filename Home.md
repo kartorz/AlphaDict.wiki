@@ -1,25 +1,26 @@
-AlphaDict by joni (li liqiong), is a lightweight, cross platform open source dictionary software,supproting linux,unix and windows. It has a open dictionary format that you can make your own dictionary,  also supports many third-party dictionary formats: cedict, startdict. 
+AlphaDict by joni lee (li liqiong) <joni.kartorz.lee@gmail.com>
+
+It's a lightwight, open-source dictionary software with a open dict format that you can make your own dictionary, being a cross platform software, supproting linux, unix and windows.
+
+Features:
+  * Support lots of third-party dictionary formats: cedict, startdict, dicts.info, IDP,etc.
+  * Capture Word of Screen.
+  * Vocabulary book.
+  * Be easy to make your own dictionary.
+
+You can download software, code, dicts and get information from the below URLs.
+  sourceforge: "http://sourceforge.net/projects/alphadict"
+  github     : "https://github.com/kartorz/AlphaDict"
+  netdisk    : "http://pan.baidu.com/s/1dD9v12D"
+  wiki       : "https://github.com/kartorz/AlphaDict/wiki"
 
 HOWTOs
 ------
-* To compile code see:  [[compilation]]
-* 
-AlphaDict has made some open source dictionaries, you can download from
-    "http://pan.baidu.com/s/1o6uhAyQ"
+* How to Compile :  [[compilation]]
+* How to Make Dictionary
+* How to Append Dictionaries
+* How to Use the Third-Party Dictionaries
+* How to Report Bugs, Contribute or Contact
 
-AlphaDict 1.2
-	(Todo):
-	-- Release windows version.
-	-- Added words book.
-        -- Support other GPL dicts.
 
-AlphaDict 1.0
-	The first version: basically lookup, support cedict and stardict dictionaries
-	by using tools to convert.
 
-AlConvert 1.0
-	The first version: support "Front-end format of alphadict v1" and
-        "File Structure of Alphadict Dictionary Version 1".
-	
-	Support duplicate index, eg: the same index string within in the tree,
-	with different explantion. This is a unpleasant feature, for supporting cedict.
