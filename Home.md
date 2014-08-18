@@ -8,11 +8,18 @@ Features:
   * Vocabulary book.
   * Be easy to make your own dictionary.
 
-You can download software, code, dicts and get information from the below URLs.
+Homepages:
+You can download software, code, dicts and get information from the below homepages.
   * sourceforge: "http://sourceforge.net/projects/alphadict"
   * github     : "https://github.com/kartorz/AlphaDict"
   * netdisk    : "http://pan.baidu.com/s/1dD9v12D"
   * wiki       : "https://github.com/kartorz/AlphaDict/wiki"
+
+Download:
+You can download the latest software from the above homepages, or the below hyperlink directly:
+   * AlphaDict_src_v1.2.tar.gz: [[source code]]
+   * AlphaDict_win32_v1.2.rar : [[win32 application]]
+   * [[Dictionaries]]
 
 HOWTOs
 ------
