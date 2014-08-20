@@ -15,7 +15,6 @@ It's a lightweight, open-source dictionary software with a open dict format that
 Check homepages to get news, download software, code, dicts.
   * sourceforge: "http://sourceforge.net/projects/alphadict"
   * github     : "https://github.com/kartorz/AlphaDict"
-  * wiki       : "https://github.com/kartorz/AlphaDict/wiki"
 
 ####Download:  
 You can download latest version software from here or Homepages:
