@@ -1,4 +1,4 @@
-[[中文]]
+
 --------
 
 AlphaDict by joni lee (li liqiong) <joni.kartorz.lee@gmail.com>
