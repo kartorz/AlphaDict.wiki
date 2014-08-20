@@ -22,7 +22,7 @@ Besides Homepages, you can download latest version software from here directly:
    * [install_alphadict_win32_Rev1.2.exe](http://pan.baidu.com/s/1yC0sY)
    * [[Dictionaries]]
 
-####HOWTOs
+####HowTo
 * How to Compile :  [[compilation]]
 * How to Make Dictionaries : [[dictionaries]]
 * How to Append Dictionaries to AlphaDict : [[dictionaries]]
