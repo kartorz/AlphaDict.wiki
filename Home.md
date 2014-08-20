@@ -18,7 +18,7 @@ Check homepages to get news, download software, code, dicts.
   * wiki       : "https://github.com/kartorz/AlphaDict/wiki"
 
 Download:    
-Besides the homepages, You can download from the below hyperlink directly:
+Besides the homepages, You can download from the below directly:
    * [AlphaDict_src_v1.2.tar.gz](http://pan.baidu.com/s/1kT3JOMj)
    * [install_alphadict_win32_Rev1.2.exe](http://pan.baidu.com/s/1yC0sY)
    * [[Dictionaries]]
