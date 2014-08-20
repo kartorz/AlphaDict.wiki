@@ -1,5 +1,5 @@
 ### [[中文主页]]
-### -----------
+----------------
 
 AlphaDict by joni lee (li liqiong) <joni.kartorz.lee@gmail.com>
 
@@ -19,8 +19,8 @@ Check homepages to get news, download software, code, dicts.
 
 Download:    
 Besides the homepages, You can download from the below hyperlink directly:
-   * [AlphaDict_src_v1.2.tar.gz](http://pan.baidu.com/s/1kT3JOMj "net disk")
-   * [install_alphadict_win32_Rev1.2.exe](http://pan.baidu.com/s/1yC0sY "net disk")
+   * [AlphaDict_src_v1.2.tar.gz](http://pan.baidu.com/s/1kT3JOMj)
+   * [install_alphadict_win32_Rev1.2.exe](http://pan.baidu.com/s/1yC0sY)
    * [[Dictionaries]]
 
 HOWTOs
