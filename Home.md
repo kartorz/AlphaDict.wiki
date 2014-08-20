@@ -1,5 +1,5 @@
-### [[中文主页]]
-----------------
+##### [[中文主页]]
+
 
 AlphaDict by joni lee (li liqiong) <joni.kartorz.lee@gmail.com>
 
