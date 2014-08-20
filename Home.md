@@ -23,7 +23,6 @@ Besides Homepages, you can download latest version software from here directly:
    * [[Dictionaries]]
 
 ####HOWTOs
-
 * How to Compile :  [[compilation]]
 * How to Make Dictionaries : [[dictionaries]]
 * How to Append Dictionaries to AlphaDict : [[dictionaries]]
