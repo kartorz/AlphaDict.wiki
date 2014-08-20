@@ -8,7 +8,7 @@ It's a lightweight, open-source dictionary software with a open dict format that
 ####Features:
   * Support lots of third-party dictionary formats: cedict, startdict, dicts.info, IDP,etc.
   * Capture Word of Screen.
-  * Vocabulary book.
+  * Vocabulary Book.
   * Be easy to make your own dictionary.
 
 ####Homepages:    
@@ -17,7 +17,7 @@ Check homepages to get news, download software, code, dicts.
   * github     : "https://github.com/kartorz/AlphaDict"
 
 ####Download:  
-You can download latest version software from here or Homepages:
+Besides Homepages, you can download latest version software from here directly:
    * [AlphaDict_src_v1.2.tar.gz](http://pan.baidu.com/s/1kT3JOMj)
    * [install_alphadict_win32_Rev1.2.exe](http://pan.baidu.com/s/1yC0sY)
    * [[Dictionaries]]
