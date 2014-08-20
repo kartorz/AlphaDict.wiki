@@ -1,7 +1,6 @@
 ##### [[中文主页]]
 -----------------
 
-
 AlphaDict by joni lee (li liqiong) <joni.kartorz.lee@gmail.com>
 
 It's a lightwight, open-source dictionary software with a open dict format that you can make your own dictionary, being a cross platform software, supproting linux, unix and windows.
