@@ -1,3 +1,6 @@
+### [[中文主页]]
+### -----------
+
 AlphaDict by joni lee (li liqiong) <joni.kartorz.lee@gmail.com>
 
 It's a lightwight, open-source dictionary software with a open dict format that you can make your own dictionary, being a cross platform software, supproting linux, unix and windows.
@@ -16,8 +19,8 @@ Check homepages to get news, download software, code, dicts.
 
 Download:    
 Besides the homepages, You can download from the below hyperlink directly:
-   * [AlphaDict_src_v1.2.tar.gz](http://pan.baidu.com/s/1yC0sY)
-   * AlphaDict_win32_v1.2.rar : [[win32 application]]
+   * [AlphaDict_src_v1.2.tar.gz](http://pan.baidu.com/s/1kT3JOMj "net disk")
+   * [install_alphadict_win32_Rev1.2.exe](http://pan.baidu.com/s/1yC0sY "net disk")
    * [[Dictionaries]]
 
 HOWTOs
@@ -28,9 +31,6 @@ HOWTOs
 * How to Use the Third-Party Dictionaries : [[convert dictionaries]]
 * How to Report Bugs, Contribute or Contact: [[auther]]
 
-
-[[中文主页]]
------------
 
 
 
