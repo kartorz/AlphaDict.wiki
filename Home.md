@@ -19,8 +19,9 @@ Check homepages to get news, download software, code, dicts.
 ####Download:  
 Besides Homepages, you can download latest version software from here directly:
    * AlphaDict_src_v1.2.tar.gz
-     [百度网盘](http://pan.baidu.com/s/1kT3JOMj)  "&ensp  &ensp"    [mongofiles](http://www.mongofiles.com/file/69974/install_alphadict_win32_Rev1.2.exe)  (http://www.mongofiles.com/file/69978/AlphaDict_src_v1.2.tar.gz#sthash.ECLEKmEt.dpuf)
-   * [install_alphadict_win32_Rev1.2.exe](http://pan.baidu.com/s/1yC0sY)
+     [百度网盘](http://pan.baidu.com/s/1kT3JOMj)  [mongofiles](http://www.mongofiles.com/file/69978/AlphaDict_src_v1.2.tar.gz)
+   * install_alphadict_win32_Rev1.2.exe     
+     [百度网盘](http://pan.baidu.com/s/1yC0sY)   [mongofiles](http://www.mongofiles.com/file/69974/install_alphadict_win32_Rev1.2.exe) 
      
    * [[Dictionaries]]
 
