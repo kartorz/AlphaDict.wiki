@@ -12,7 +12,7 @@ It's a lightweight, open-source dictionary software with a open dict format that
   * Be easy to make your own dictionary.
 
 ####Homepages:    
-Check homepages to get news, download software, code, dicts.
+Check homepages to get news, download software, code and dicts.
   * sourceforge: "http://sourceforge.net/projects/alphadict"
   * github     : "https://github.com/kartorz/AlphaDict"
 
