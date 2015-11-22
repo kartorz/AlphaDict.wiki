@@ -18,10 +18,10 @@ Check homepages to get news, download software, code and dicts.
 
 ####Download:  
 Besides Homepages, you can download latest version software from here directly:
-   * AlphaDict_src_v1.2.tar.gz [百度网盘](http://pan.baidu.com/s/1kT3JOMj)  [mongofiles](http://www.mongofiles.com/file/69978/AlphaDict_src_v1.2.tar.gz)
-   * install_alphadict_win32_Rev1.2.exe [百度网盘](http://pan.baidu.com/s/1yC0sY)   [mongofiles](http://www.mongofiles.com/file/69974/install_alphadict_win32_Rev1.2.exe) 
+   * AlphaDict_src_vm.n.tar.gz [百度网盘](http://pan.baidu.com/s/1c08HMEk) 
+   * install_alphadict_win32_Revm.n.exe [百度网盘](http://pan.baidu.com/s/1c08HMEk)
      
-   * [Dictionaries](http://pan.baidu.com/s/1o6uhAyQ)
+   * [Dictionaries](http://pan.baidu.com/s/1c08HMEk)
 
 ####HowTo
 * How to Compile :  [[compilation]]
@@ -29,7 +29,6 @@ Besides Homepages, you can download latest version software from here directly:
 * How to Append Dictionaries to AlphaDict : [[dictionaries]]
 * How to Use the Third-Party Dictionaries : [[convert dictionaries]]
 * How to Report Bugs, Contribute or Contact: [[author]]
-
 
 
 
