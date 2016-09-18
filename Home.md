@@ -21,7 +21,7 @@ Besides Homepages, you can download latest version software from here directly:
    * AlphaDict_src_vm.n.tar.gz [百度网盘](https://pan.baidu.com/s/1bTUJF4) 
    * install_alphadict_win32_Revm.n.exe [百度网盘](https://pan.baidu.com/s/1bo2ixZ5)
      
-   * [Dictionaries](http://pan.baidu.com/s/1c08HMEk)
+   * [Dictionaries](https://pan.baidu.com/s/1o6uhAyQ)
 
 ####HowTo
 * How to Compile :  [[compilation]]
