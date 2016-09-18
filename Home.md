@@ -18,8 +18,8 @@ Check homepages to get news, download software, code and dicts.
 
 ####Download:  
 Besides Homepages, you can download latest version software from here directly:
-   * AlphaDict_src_vm.n.tar.gz [百度网盘](http://pan.baidu.com/s/1c08HMEk) 
-   * install_alphadict_win32_Revm.n.exe [百度网盘](http://pan.baidu.com/s/1c08HMEk)
+   * AlphaDict_src_vm.n.tar.gz [百度网盘](https://pan.baidu.com/s/1bTUJF4) 
+   * install_alphadict_win32_Revm.n.exe [百度网盘](https://pan.baidu.com/s/1bo2ixZ5)
      
    * [Dictionaries](http://pan.baidu.com/s/1c08HMEk)
 
