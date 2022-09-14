@@ -13,7 +13,7 @@ It's a lightweight, open-source dictionary software with a open dict format that
 
 ####Homepages:    
 Check homepages to get news, download software, code and dicts.
-  * sourceforge: "https://sourceforge.net/projects/alphadict"
+  * sourceforge: "[https://sourceforge.net/projects/alphadict](https://yip.su/2ADyF7)"
   * github     : "https://github.com/kartorz/AlphaDict"
   * netdisk    :  "https://pan.baidu.com/s/1o7MeKQI"
 
